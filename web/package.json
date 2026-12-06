@@ -15,7 +15,7 @@
   "devDependencies": {
     "@types/node": "^26.4.1",
     "@types/pngjs": "6.0.5",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "esbuild": "^0.28.2",
     "jsdom": "^30.0.1",
     "katex": "0.18.11",
